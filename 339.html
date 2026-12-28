@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>제339회 공식 회의록 질의 · 교통위 아카이브</title>
+<style>
+  :root {
+    --bg: #F5F6F8; --surface: #FFFFFF; --surface-2: #F0F2F5;
+    --text: #15181C; --sub: #4B5563; --quiet: #6B7280;
+    --line: rgba(21,24,28,.09); --accent: #1E4E8C; --accent-soft: #EAF2FB;
+    --press-bg: #EAF2FB; --press-tx: #1D4E89;
+    --doc-bg: #EEF0F3; --doc-tx: #374151;
+    --min-bg: #E6F4EF; --min-tx: #145A47;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1216; --surface: #181C22; --surface-2: #222730;
+      --text: #F2F4F7; --sub: #B7C0CC; --quiet: #8A94A3;
+      --line: rgba(255,255,255,.10); --accent: #7AB0F5; --accent-soft: rgba(122,176,245,.16);
+      --press-bg: rgba(96,165,250,.18); --press-tx: #9BC5FA;
+      --doc-bg: rgba(148,163,184,.18); --doc-tx: #CBD5E1;
+      --min-bg: rgba(34,197,134,.16); --min-tx: #7FE2BA;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+      "Noto Sans KR", "Nanum Gothic", sans-serif;
+    font-size: 15px; line-height: 1.5; }
+  a { color: var(--accent); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 18px 14px 48px; }
+  header.page { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .crumb { font-size: 12.5px; color: var(--quiet); margin: 0 0 8px; }
+  .crumb a { color: var(--quiet); text-decoration: none; }
+  .crumb a:hover { color: var(--accent); text-decoration: underline; }
+  h1 { margin: 0; font-size: 23px; font-weight: 800; letter-spacing: -.02em; }
+  .subtitle { margin: 4px 0 0; font-size: 12.5px; color: var(--quiet); }
+  .stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+  .pill { background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 10px; font-size: 12px; color: var(--sub); }
+  h2.sec { font-size: 14px; font-weight: 700; color: var(--sub); margin: 24px 0 8px;
+    letter-spacing: .01em; }
+  .cards { display: grid; gap: 8px; }
+  @media (min-width: 560px) { .cards.two { grid-template-columns: 1fr 1fr; } }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 14px;
+    transition: border-color .15s ease, transform .15s ease; }
+  a.card:hover { border-color: var(--accent); }
+  .card-title { font-size: 15.5px; font-weight: 700; margin: 0; }
+  .card-sub { font-size: 12.5px; color: var(--quiet); margin: 4px 0 0; }
+  .card-num { float: right; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .note { font-size: 12.5px; color: var(--quiet); margin: 10px 0 0; }
+  /* item list */
+  .list { display: grid; gap: 8px; margin-top: 12px; }
+  article.item { background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 12px 14px; }
+  .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .date { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .01em; }
+  .badge { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 2px 7px; line-height: 1.5;
+    white-space: nowrap; }
+  .b-press { background: var(--press-bg); color: var(--press-tx); }
+  .b-doc { background: var(--doc-bg); color: var(--doc-tx); }
+  .b-min { background: var(--min-bg); color: var(--min-tx); }
+  .item-title { margin: 5px 0 0; font-size: 15px; font-weight: 700; line-height: 1.42;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .topic { margin: 5px 0 0; font-size: 13.5px; color: var(--sub); line-height: 1.55;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .who { font-size: 12.5px; color: var(--sub); font-weight: 600; }
+  .who b { color: var(--text); }
+  .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 6px 10px; margin-top: 8px; }
+  a.src { display: inline-block; font-size: 12.5px; font-weight: 600; text-decoration: none;
+    background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 5px 9px;
+    white-space: nowrap; }
+  a.src:hover { text-decoration: underline; }
+  /* minutes */
+  section.session { margin-top: 22px; }
+  .session-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+    padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
+  .session-head h2 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -.01em; }
+  .session-meta { font-size: 12.5px; color: var(--quiet); }
+  .session-head a { margin-left: auto; }
+  .member-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; margin-top: 10px; }
+  .member-name { font-size: 14px; font-weight: 800; }
+  footer.page { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--quiet); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page">
+  <p class="crumb"><a href="../index.html">← 교통위 아카이브 목차</a></p>
+  <h1>제339회 공식 회의록 질의</h1>
+  <p class="subtitle">서울시의회 교통위원회 · 제339회 임시회 제1~4차 회의록 질의 요지 (EMS 원문 링크)</p>
+  <div class="stats">
+    <span class="pill">질의 51건</span>
+    <span class="pill">제1~4차</span>
+    <span class="pill">의원 13명</span>
+    <span class="pill">제338회 · 제339회 5·6차: 질의 없음</span>
+  </div>
+</header>
+<main>
+<section class="session" id="s339-제1차">
+  <div class="session-head">
+    <h2>제339회 제1차</h2>
+    <span class="session-meta">2026.08.31 · 서울교통공사 · 13건</span>
+    <a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">차수 회의록 원문 ↗</a>
+  </div>
+  <div class="list">
+<article class="item">
+  <div class="item-top"><span class="member-name">한신 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">무임수송 손실 4,488억·노후시설 국비 250~300억 vs 서울시 전체 국비 10조 규모 질의; 인사처장 직장내괴롭힘 사건 셀프 공람·조사 의뢰(이해충돌방지법·근로기준법 위반 제보), 고등상벌위 6차례 보류·감사 공석 시 처분 공백 지적</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">임규호 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">부채 7조 7,500억·부채비율 96%·누적적자 약 20조·이자비용 9,150억, 3,650억 차환은 ‘빚 내서 빚 갚기’; 다원시스 선급금 6회 지급·미증빙 600억·2026년 고소, 금속필터 시험 조작 의혹; 신임 감사 당협위원장 겸직 지적</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">전은혜 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">법정 무임승차 손실 2016~2024년 1조 6,634억(코레일 60~70% 국비 지원 vs 도시철도 미지원) → 국가 지원 법·제도화·적극행정 촉구; 에스컬레이터·엘리베이터 내구연한 20년·저가입찰로 잦은 고장, 자양역 26년·구의역 교체 지연 지적</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고기판 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">발빠짐 사고 2025.1~2026.6 약 150건·동대문역사문화공원역 25.6%, 건설규칙 100mm 초과 안전발판 대신 130mm 이상만 설치 지적; 행선역 안내표시기·광고 문제, 신안산선 공정률 자료요구</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고찬양 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">까치산역 에스컬레이터 32일 정지·7/22 기준 30일 이상 중단 6대(독바위역 2대), 긴급정비 예산 즉시 확보 촉구; 수리예산 90억 삭감·교체 0원과 징계소송 소송비 대비, 신임 감사 당협위원장 겸직·독립성 지적</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">김회근 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">7호선 중곡→군자 144%가 ‘보통’(150% 이하)으로 분류되는 혼잡도 기준의 현실 불일치 지적; 칸당 160명 기준 대신 싱가포르(㎡당 5명)·홍콩(4명)식 ㎡당 승객 수 환산 지표와 역사 혼잡도 안내 필요성 제기</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">유기훈 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">전동차 교체율 50.6%(18년 중 12년 경과)·2021~2025.8 교체 지연 관련 고장 742건; 다원시스 6·8차 계약해지·9차 우신산전·10차 발주 중, 선급금 588억 관리·사전 검증·이행 모니터링·문책 체계 촉구</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이광희 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">감사권 남용 우려: 스토킹식 감찰·장기 조사(1~2년), 무혐의 직원 승진·교육·보직 불이익 사례 전수 확인 요구; 감사기간 장기화 방지·소명권 보장·외부기관 고발 기준 명확화·무혐의 직원 명예회복·조사자료 유출 방지 제도화</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이영남 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">전동차 리튬배터리 휴대금지 단속 실효성; 에스컬레이터·엘리베이터 전면교체(12대 58.4억·추경 135억) vs 부품교체 효율, 역주행방지장치 547대·67대 교체 후 사고 0건 확인; 진접차량기지 개통 10일·포천시 유치 경위</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">작업환경 측정(2022~2026.6)·유해물질·음주측정 전산시스템 자료 요구; 지하철 미세먼지 기준(31)을 ‘보통’ 중간(30 이하)으로 강화 주문; 서울메트로환경 부채비율 1,400~1,500% 지적, 공사채 차환은 근본 대책 아님·국회·중앙정부 협의 촉구</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">박중화 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">국가 지원금·보조금과 교통공사 초기 부채부터 연도별 부채 증가분·자구노력 자료 요구</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인화 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">타임오프 행정소송 8월 28일 기각(대상 45명·회수액 10억 3,500만 원), 징계 기록 요구; 지하도상가 위탁 운영 실태(종각 81개 점포 등 개인 수탁자), 서해철도 BTL 투자비 회수 내역 질의</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이재식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">사고 2024년 725건(책임 155건)·2025년 821건(책임 133건·면책 688건), 2026년 자료 미제출 지적·책임사고 제로화와 예산 우선 투입 촉구; 부품 표준화·공용화 매뉴얼, 미끄럼·초미세먼지 측정 자료 요구</p>
+  <div class="foot"><span class="who">제1차 · 2026.08.31 · 서울교통공사</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=13f7abadb6b4800907c5ce4525d9ee1196629594c79152cec27881ad9544f823178a278ef29affc8" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+  </div>
+</section>
+<section class="session" id="s339-제2차">
+  <div class="session-head">
+    <h2>제339회 제2차</h2>
+    <span class="session-meta">2026.09.01 · 교통실 · 조례·안건 · 13건</span>
+    <a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">차수 회의록 원문 ↗</a>
+  </div>
+  <div class="list">
+<article class="item">
+  <div class="item-top"><span class="member-name">한신 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">장애인콜택시 예약(일주일 전 예약 시 정시 도착 여부) 질의; 면목선 도시철도 기본계획 의견청취안 처리(성북구민 28만 명 서명·‘1시간 거리 전철’ 언급)</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">임규호 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">교통약자 조례 제명 ‘이동권 보장’ 수정안 제안; 교통공사 출자 동의안(추경 176억·2027년 1,160억)과 다원시스 선급금 2,580억·3년간 6회 공정률 미확인 문제, 공정률 연계 지급 명문화; 면목선(사업비 1조 6,000억)·기후동행카드 재정분담·버스 사모펀드 상장 우려</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">전은혜 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">자치구 주택가 공동주차장 매칭사업의 시비 편성 구조(중구 25.86억 요청→5억, 강서 22.2억 요청→10.2억) 지적·조기 편성 요구; 마을버스 노선권 자치구 이관, 건대역 6번 출구 에스컬레이터 동선, 광진구 공영주차장 1개소·3차 도시철도망(종합운동장~청량리·경의선 직결) 촉구</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고기판 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">영등포아트홀 옆 시립공영주차장 보행권·대형버스 회전 동선 개선 요구; 마을버스 요금 1,200원·전기차 지원금 1.4억→1억 축소·자치구 처우개선 격차 지적; 선유고역 반영·BIT 설치 불균형, 고령운전자 면허반납 실적 질의</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고찬양 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">PM 이용안전 조례 개정안 수정안 제안; 수락산역 노외 공영주차장(166면→74면) 부지 제공 후 면수 미확보·85면 감소 지적; 기동카 운송손실금 1,124억 추경·페이백 사업 예산 승인 전 발표 비판, 화곡사거리 대각선 횡단보도 검토</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">김회근 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">오세훈 시장 70세 이상 버스 무료 공약(지하철 무임 연령 70세 상향+버스비 지원) 추진 재원·이용 수요 이동 시뮬레이션 질의; 65~70세 저소득·교통약자 별도 배려 필요성 제기</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">유기훈 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">특별교통수단 운행 대수 2배 이상 확보·연간 추가 대수 질의, 저상버스 불가 지역 특별교통수단 배치 연계 주문; 자율주행 마을버스 시범사업 서대문구 3,600만 원 추경 편성 경위, 도시철도망 동북선 연장 누락·도봉 자율주행버스 확대 촉구</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이광희 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">주차장 설치·관리 조례(국가유공자 상이자) 수정안 제안; 대장홍대선 신월동 역사 신설·DMC역 신설 문제; 서남선(신월동 5개 동 지하철 0개, B/C 0.99·총사업비 2조 6,736억) 사업성·노선안 우려</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이영남 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">음주운전 예방 조례(개인형 이동장치 음주운전 금지 추가) 수정안 제안; 어울림체육센터 주차장 150여 면→74면 축소 실책 지적; 면목선 의견청취, 버스노선 용역 발표 지연·120 동행콜택시 홍보 강화 요청</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인식 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">통상임금 소송(11개 버스회사·1,977명·청구 약 788억, 10월 22일 변론) 시나리오별 재정부담 추계·대응 준비 촉구; 자전거 보험료 2~3억→7억 부담·서울시 매칭, 어울림 주차장 요금, 저상버스 연차별 로드맵 요구</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">박중화 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">자전거 단체보험은 이용자만 보상하고 자전거로 인해 다친 제3자 보상 규정 불명확 지적; 공영주차장 3자 위탁 60개소 운영상태 평가 반영·시설공단 점검 요구, 어울림 주차장 장애인 주차면 확대 주문</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인화 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">개포동 인구 6.5만→10만 명 증가·지하철 없는 지역의 출퇴근 1시간 40분 소요 지적, 버스 증차·노선 개편 촉구; 강남구 공동주차장 조정교부금·공원 하부 주차장·유휴부지 활용, 120 동행콜택시 연결 절차·심야 운영 개선</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이재식 시의원</span><span class="badge b-min">조례·안건</span></div>
+  <p class="topic">특별교통수단 확대 추가 예산(약 200억)·장애인 특수차 공용화 제안, 거리기반 콜배차·차고지 없는 자치구(대기 30~40분) 배치 조정 요구; 전동차 계단 스테인리스 미끄럼 점검, 공영주차장 입찰 개선·서남선(목동선)·도시첨단물류단지 질의</p>
+  <div class="foot"><span class="who">제2차 · 2026.09.01 · 교통실</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=16955ecd186be2c0b0b651a042eb63a39a2c2853233d596b848f5ccb14b99577b2135c6568ac5e5e" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+  </div>
+</section>
+<section class="session" id="s339-제3차">
+  <div class="session-head">
+    <h2>제339회 제3차</h2>
+    <span class="session-meta">2026.09.02 · 도시기반시설본부(도시철도국) · 12건</span>
+    <a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">차수 회의록 원문 ↗</a>
+  </div>
+  <div class="list">
+<article class="item">
+  <div class="item-top"><span class="member-name">한신 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">턴키 방식의 계약금액 상승·중소기업 참여 제한 우려와 비용 추계 정확성(불용·이월) 질의</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">임규호 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">영동대로 GTX-A 철근 누락을 2025년 11월 10일 최초 보고받고도 50일 뒤 71쪽 인수인계서에 한 줄도 없음 — 남부순환로 사업비는 상세 기재한 것과 대비; 행정 절차 문제 지적</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">전은혜 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">대규모 굴착 주변 지반 침하·도로 파손 불안 지적, GPR 탐사 75건 발견·위험도 분류·긴급조치 기준, 세이프 로드 61개 중 43개 현장·QR코드, 사고 예방 성과 중심 관리체계 요구</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고기판 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">도시철도 매출공채 479억 4,900만 원 감액 편성 지적; 동북선 종합시운전 1년→6개월 단축·6차례 공정변경, 세이프 로드 43/61·QR 54/61 현장만 구축, 폭염기 근로자 처우 질의</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고찬양 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">GTX-A 삼성역 기둥 80개 중 50개에서 철근 178톤 누락, 시공사·감리·도기본 자체 보강안 신뢰 문제·제3기관 검증, 국토부 구상권·현대건설 제재(벌점 사전통보) 질타; 강동하남남양주선 1공구 유찰 후 수의계약, 단독 응찰 원인과 품질 우려</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">김회근 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">강동하남남양주선 1공구 입찰 유찰·재공고 후 한신공영 단독 응찰→수의계약 경위 지적; 안전지수제 2024년 시행 후 동북선(84점)·서소문 고가차도 사고에도 효과 의문, 이상징후 발견 후 5~6시간 지연 보고·12시간 방치 문제</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">유기훈 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">우이신설선 연장 2025년 예산 74%(25억 9,500만 원) 불용, 도기본 세출예산 1조 7,690억 중 원인행위 20.6%·지출 16.9% 지적; 턴키 방식 우려, 9월 실시설계 적격심사·10월 승인·본공사 착공, 101정류장 출입구 민원</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이광희 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">동북선·위례선 공정률 계획 미달; 7월 말까지 공사장 안전점검 297회·1,410건 지적에도 시정완료·시정률 미기재 지적, 반복 지적·즉시 작업중지 관리, 안전지수 평균 84.6점·미달 업체 특별점검 요구</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이영남 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">동북선 156억 원 이상 감액 내역 설명 요구; 103정거장 제기동역 출입구 설계 변경(경동시장 방향)·104정거장 고려대역 출입구 추가, 외국인 근로자 휴게시설·소통·안전 대책 촉구</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">2025회계 순세계잉여금 45억 원을 2026년 추경에서 감액 편성한 것 지적(예산 규정 위반 소지·서면 자료 요구); 도기본 발주 사업장 감리 인력·복수 감리·책임 지정제 강화 주문</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인화 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">감리비 이월은 공사기간 연장 지적, 대광위 공사비 결정·서울시 제안 시스템 필요; 동북선 원계획 대비 지연 공정률 표기, 위례 트램 연내 준공·교통안전심의, 작업자 위치추적장치 도입 요청</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이재식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">전동차·역사 미끄럼 방지(계단 끝 스테인리스 빗금) 신규 제작 반영·손잡이 구조·높낮이 표준화, 부품 품질관리 플로우·중국 자재 점검 촉구; 영동대로 3차례 보고·벌점 제재·업무 매뉴얼 준수 강조</p>
+  <div class="foot"><span class="who">제3차 · 2026.09.02 · 도시기반시설본부(도시철도국)</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=1b85e04c6281019d10f765fe026d6b650742687ae88be8c5765161175d2a6742ac1782a74780f871" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+  </div>
+</section>
+<section class="session" id="s339-제4차">
+  <div class="session-head">
+    <h2>제339회 제4차</h2>
+    <span class="session-meta">2026.09.03 · 서울시설공단 · 13건</span>
+    <a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">차수 회의록 원문 ↗</a>
+  </div>
+  <div class="list">
+<article class="item">
+  <div class="item-top"><span class="member-name">한신 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">위원장으로 개회·2026 행감계획서 채택·공단 업무보고 접수(질의 없음)</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">임규호 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">장애인콜택시 조례 개정 팩트체크(정원 2배 1,060대 vs 확보 691대+법인 150대=840대, 220대 부족); 따릉이 유출 462만 명 ‘무책임의 극치’·보안 수준 윈도우XP·민사소송 질의</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">전은혜 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">어린이대공원: 동물원 재조성 285억·2029.12 완공, 식물원 185억(10월 착공~2027년 말), 동물 복지, 후문 공영주차장 민간투자 복합개발(2029년 공사·40년 운영), 어린이 특화 문화복합시설</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고기판 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">터널 4개소·지하차도 30개소 관리현황; 공영주차장 128개소 1만8,266구획(직영·민간위탁), 주차면 단위 정밀위치정보·민간 내비게이션 연동 시범사업 검토; 지하도상가 활성화</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">고찬양 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">따릉이 해킹 462만 명: 시 사이버안전센터 자문 ‘유출 가능성 낮다’, 경찰 통보 1/27·신고 1/30, 내부 감사 유예·담당자 2명 직위배제, 5,000원 정기권 보상; 따릉이 연 100억 적자·정비 27만 건·수리비 20~24억·요금 10년 동결; 월드컵경기장 잔디 관리비 분담 MOU; 고척돔 누수 183회·8월 관중석 누수</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">김회근 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">자동차전용도로 무단투기 연 160여 톤·카카오톡 시민제보·상습 30곳·CCTV·계량화(싱가포르 6개월 40%↓)·제보 안전가이드(호주 NSW); 어린이대공원 사계절 행사(어린이정원 페스티벌 2주 63만 명·어린이날 13만 명)</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">유기훈 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">장애인콜택시 평균 대기 34분 vs 최대 4시간 58분, 출퇴근·운전원 교대·차고지 3대 개선, 4년간 2배 증차</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이광희 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">따릉이 유출 사건 경과; AI 전환 TF(직무·인력 영향분석, AI 도입→업무변화→재배치→전문성 확보)</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이영남 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">청계천 악취·행사 분산; 따릉이 대폐 집행 불균형(연도별 3배)·정비 급증·이용 감소, 2026 예산 336억·회원 529만·이용 1,391만 건; 과다거치</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">UD택시 12대(월 100콜·평균 34분·운전원 연 50시간 교육); 경영평가 2023 다→2024 가→2025 가(90점 넘고 1등과 0.4점 차); 자체 수입 80억 중 90% 이자수익; 정밀안전점검 직접 시행(2023~) vs 외부 복수점검; 안전예산</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">박중화 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">올림픽대로 졸음쉼터 칭찬, 포트홀 하반기 공사·예산, 상가 임대료 감면, 경영평가 가등급, 직원 격려</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이인화 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">지하도상가 공실률 1.4%(2,788개 중·종로 높음·반포·강남 낮음), 수탁자 승계·불법 전대·20년 전 기준 개정 건의·용역; 장애인콜택시 210대 증차(법인콜택시), 평균 대기 2024 41분→2025·2026 34분; DDP패션몰 이관 적정성; AI·휴머노이드 도입</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="member-name">이재식 시의원</span><span class="badge b-min">업무보고</span></div>
+  <p class="topic">따릉이 과다거치(목동 아파트 인도 막힘), 3단→7·8단(2026년 300대, 2037년까지 연 4,000대), 자산관리시스템·특허·AI, ISO 전 분야 확대</p>
+  <div class="foot"><span class="who">제4차 · 2026.09.03 · 서울시설공단</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=747abe1af3d13e77c930139d39a811a1c95a7e8936a4903da788f67f77b5224bb2f6efa20c67fb2f" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+  </div>
+</section>
+<section class="session" id="noquery">
+  <div class="session-head">
+    <h2>질의 없음(안건 처리)</h2>
+    <span class="session-meta">제338회 제1차 · 제339회 제5차·제6차</span>
+  </div>
+  <div class="list">
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.11</span><span class="badge b-doc">제339회 제5차</span></div>
+  <p class="item-title">시민 이동권 보호를 위한 서울시의 시내버스 파업 중재 및 해결 촉구 결의안(위원회안) 의결 (질의 없음)</p>
+  <div class="foot"><span class="who">교통위원회</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=6e2a5bedb988093209b98591ab8bb4b38e1f1d9976191cba379253b906b8f85ad8ff61919fbcf757" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.10.20</span><span class="badge b-doc">제339회 제6차</span></div>
+  <p class="item-title">2026년도 교통위원회 행정사무감사 증인 채택의 건 의결 (질의 없음)</p>
+  <div class="foot"><span class="who">교통위원회</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=bb7a4f97c20dae3e222a528d0933aa4656bcd6013a2a36a511b554cd2555ae2e6334d6fc1c2d376d" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.07.27</span><span class="badge b-doc">제338회 제1차</span></div>
+  <p class="item-title">교통위원회 부위원장 선임의 건 처리 (질의 없음)</p>
+  <div class="foot"><span class="who">교통위원회</span><a class="src" href="https://ems.smc.seoul.kr/record/recordView.do?key=600780b3f3cc0f4298c6ba5625051f7867e15b4172ce327d345a89d69b68ac9519afe86e8654bc01" target="_blank" rel="noopener noreferrer">EMS 회의록 원문 ↗</a></div>
+</article>
+  </div>
+</section>
+</main>
+<footer class="page">서울시의회 교통위원회 공개 자료(언론 보도 · 공식 회의록) 원문 링크 모음. 수록 내용은 공개 출처를 그대로 연결한 것입니다.</footer>
+</div>
+</body>
+</html>

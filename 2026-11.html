@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>2026년 11월 · 교통위 아카이브</title>
+<style>
+  :root {
+    --bg: #F5F6F8; --surface: #FFFFFF; --surface-2: #F0F2F5;
+    --text: #15181C; --sub: #4B5563; --quiet: #6B7280;
+    --line: rgba(21,24,28,.09); --accent: #1E4E8C; --accent-soft: #EAF2FB;
+    --press-bg: #EAF2FB; --press-tx: #1D4E89;
+    --doc-bg: #EEF0F3; --doc-tx: #374151;
+    --min-bg: #E6F4EF; --min-tx: #145A47;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1216; --surface: #181C22; --surface-2: #222730;
+      --text: #F2F4F7; --sub: #B7C0CC; --quiet: #8A94A3;
+      --line: rgba(255,255,255,.10); --accent: #7AB0F5; --accent-soft: rgba(122,176,245,.16);
+      --press-bg: rgba(96,165,250,.18); --press-tx: #9BC5FA;
+      --doc-bg: rgba(148,163,184,.18); --doc-tx: #CBD5E1;
+      --min-bg: rgba(34,197,134,.16); --min-tx: #7FE2BA;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+      "Noto Sans KR", "Nanum Gothic", sans-serif;
+    font-size: 15px; line-height: 1.5; }
+  a { color: var(--accent); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 18px 14px 48px; }
+  header.page { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .crumb { font-size: 12.5px; color: var(--quiet); margin: 0 0 8px; }
+  .crumb a { color: var(--quiet); text-decoration: none; }
+  .crumb a:hover { color: var(--accent); text-decoration: underline; }
+  h1 { margin: 0; font-size: 23px; font-weight: 800; letter-spacing: -.02em; }
+  .subtitle { margin: 4px 0 0; font-size: 12.5px; color: var(--quiet); }
+  .stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+  .pill { background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 10px; font-size: 12px; color: var(--sub); }
+  h2.sec { font-size: 14px; font-weight: 700; color: var(--sub); margin: 24px 0 8px;
+    letter-spacing: .01em; }
+  .cards { display: grid; gap: 8px; }
+  @media (min-width: 560px) { .cards.two { grid-template-columns: 1fr 1fr; } }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 14px;
+    transition: border-color .15s ease, transform .15s ease; }
+  a.card:hover { border-color: var(--accent); }
+  .card-title { font-size: 15.5px; font-weight: 700; margin: 0; }
+  .card-sub { font-size: 12.5px; color: var(--quiet); margin: 4px 0 0; }
+  .card-num { float: right; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .note { font-size: 12.5px; color: var(--quiet); margin: 10px 0 0; }
+  /* item list */
+  .list { display: grid; gap: 8px; margin-top: 12px; }
+  article.item { background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 12px 14px; }
+  .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .date { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .01em; }
+  .badge { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 2px 7px; line-height: 1.5;
+    white-space: nowrap; }
+  .b-press { background: var(--press-bg); color: var(--press-tx); }
+  .b-doc { background: var(--doc-bg); color: var(--doc-tx); }
+  .b-min { background: var(--min-bg); color: var(--min-tx); }
+  .item-title { margin: 5px 0 0; font-size: 15px; font-weight: 700; line-height: 1.42;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .topic { margin: 5px 0 0; font-size: 13.5px; color: var(--sub); line-height: 1.55;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .who { font-size: 12.5px; color: var(--sub); font-weight: 600; }
+  .who b { color: var(--text); }
+  .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 6px 10px; margin-top: 8px; }
+  a.src { display: inline-block; font-size: 12.5px; font-weight: 600; text-decoration: none;
+    background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 5px 9px;
+    white-space: nowrap; }
+  a.src:hover { text-decoration: underline; }
+  /* minutes */
+  section.session { margin-top: 22px; }
+  .session-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+    padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
+  .session-head h2 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -.01em; }
+  .session-meta { font-size: 12.5px; color: var(--quiet); }
+  .session-head a { margin-left: auto; }
+  .member-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; margin-top: 10px; }
+  .member-name { font-size: 14px; font-weight: 800; }
+  footer.page { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--quiet); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page">
+  <p class="crumb"><a href="../index.html">← 교통위 아카이브 목차</a></p>
+  <h1>2026년 11월 교통위 자료</h1>
+  <p class="subtitle">서울시의회 교통위원회 관련 언론 보도 · 공개 의회 문서</p>
+  <div class="stats">
+    <span class="pill">전체 22건</span>
+    <span class="pill">언론 보도 22건</span>
+    <span class="pill">의회 문서 0건</span>
+  </div>
+</header>
+<main class="list">
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.30</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이광희 서울시의원, 마을버스 인센티브 30억 삭감·법인택시 전액 미편성…일회성 교통정책 질타</p>
+  <div class="foot"><span class="who"><span class="who"><b>이광희</b></span> · <span class="who">예산심의</span> · 비즈리더스</span><a class="src" href="https://www.bizleaders.co.kr/news/articleView.html?idxno=68826" target="_blank" rel="noopener noreferrer">비즈리더스 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.30</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">4조 원 넘는 교통예산에 ‘복사·붙여넣기식’ 성과지표…보행안전 예산마저 삭감</p>
+  <div class="foot"><span class="who"><span class="who"><b>유기훈</b></span> · <span class="who">예산심의</span> · 서울시티</span><a class="src" href="https://www.seoulcity.co.kr/news/articleView.html?idxno=552334" target="_blank" rel="noopener noreferrer">서울시티 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.30</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">전은혜 부위원장, 장애인콜택시 1,056대 확보 실행계획 마련해야</p>
+  <div class="foot"><span class="who"><span class="who"><b>전은혜</b></span> · <span class="who">예산심의</span> · 서울뉴스통신</span><a class="src" href="https://www.snakorea.com/news/articleView.html?idxno=1068255" target="_blank" rel="noopener noreferrer">서울뉴스통신 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.25</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">[정쟁보다 칭찬4] 한신 서울시의회 교통위원장</p>
+  <div class="foot"><span class="who"><span class="who"><b>한신</b></span> · <span class="who">인터뷰</span> · 헤럴드경제</span><a class="src" href="https://biz.heraldcorp.com/article/10949428" target="_blank" rel="noopener noreferrer">헤럴드경제 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.25</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이인화 서울시의원, 서울교통공사 감사정보 접근 사전승인제 폐지 이끌어내</p>
+  <div class="foot"><span class="who"><span class="who"><b>이인화</b></span> · <span class="who">행감 질의</span> · 서울시티</span><a class="src" href="https://www.seoulcity.co.kr/news/articleView.html?idxno=551993" target="_blank" rel="noopener noreferrer">서울시티 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.19</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이재식 서울시의원, 행감·5분 발언·조례 발의로 지하철 발빠짐 근절 나선다</p>
+  <div class="foot"><span class="who"><span class="who"><b>이재식</b></span> · <span class="who">5분발언·조례</span> · 서울신문</span><a class="src" href="https://spotlight.seoul.co.kr/news/smc-seoul/2026/11/19/20261119500156" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.18</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">서울교통공사 무임수송 적자 4,488억 원…2033년 완전자본잠식 위기 속 국비 보전 시급</p>
+  <div class="foot"><span class="who"><span class="who"><b>전은혜</b></span> · <span class="who">행감 질의</span> · 디스커버리뉴스</span><a class="src" href="https://www.discoverynews.kr/news/articleView.html?idxno=1107210" target="_blank" rel="noopener noreferrer">디스커버리뉴스 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.18</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이영남 서울시의원, 따릉이 462만 명 정보 유출…서울시설공단 9개월째 징계·책임 회피</p>
+  <div class="foot"><span class="who"><span class="who"><b>이영남</b></span> · <span class="who">행감 질의</span> · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20261118500069" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.17</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">임규호 시의원, 시내버스 준공영제 고배당 우려…사모펀드 이익 구조 점검 요구</p>
+  <div class="foot"><span class="who"><span class="who"><b>임규호</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261117001086" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.16</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">따릉이 정비업무 외주화, 시의회 의결 없는 재위탁 가능성…조례 위반 여부 점검해야</p>
+  <div class="foot"><span class="who"><span class="who"><b>유기훈</b></span> · <span class="who">행감 질의</span> · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20261116500028" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.16</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">서울시 친환경차 42만 4,000대 시대…정비 인프라 확충·공동작업장 구축 시급</p>
+  <div class="foot"><span class="who"><span class="who"><b>고기판</b></span> · <span class="who">종합감사 질의</span> · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20261116500365" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.13</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">고기판 시의원, 전동차 행선역 안내표시기 고장 증가…시민 불편 해소 요구</p>
+  <div class="foot"><span class="who"><span class="who"><b>고기판</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261113000612" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.10</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이재식 서울시의원, 전기 마을버스 지역 안배·시내버스 무정차 대책 서둘러야</p>
+  <div class="foot"><span class="who"><span class="who"><b>이재식</b></span> · <span class="who">행감 질의</span> · 서울신문</span><a class="src" href="https://spotlight.seoul.co.kr/news/smc-seoul/2026/11/10/20261110500030" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.09</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이인식 시의원, 100억 감리비에도 철근 누락 못 걸러내</p>
+  <div class="foot"><span class="who"><span class="who"><b>이인식</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261109000556" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.09</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">김회근 시의원, 도시철도 건설현장 안전점검 7,807건…사고 예방 체계 논란</p>
+  <div class="foot"><span class="who"><span class="who"><b>김회근</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261109001253" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.06</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">임규호 시의원, 서울시 경전철 계획 검토 촉구…경제성 재점검 필요</p>
+  <div class="foot"><span class="who"><span class="who"><b>임규호</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261106001209" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.06</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이인식 시의원, 버스 회계감사 6년째 16곳…품질평가 없어</p>
+  <div class="foot"><span class="who"><span class="who"><b>이인식</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261106000400" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.06</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">박중화 시의원, UAM 도입 “단기 성과주의 벗어나 장기적 안목·정책 일관성 갖춰야”</p>
+  <div class="foot"><span class="who"><span class="who"><b>박중화</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261106001142" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.04</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">박중화 시의원, 대중교통 요금 인상 “시민 눈높이 맞춰 신중해야”</p>
+  <div class="foot"><span class="who"><span class="who"><b>박중화</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261104000869" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.03</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">전은혜 시의원, 시내버스 파업 대응에 58억 원 사용…시민 이동권 보장 촉구</p>
+  <div class="foot"><span class="who"><span class="who"><b>전은혜</b></span> · <span class="who">행감 질의</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261103000876" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.03</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">이인식 시의원, 마을버스 위기 해소 정책 토론회…시민 이동권 보장 강조</p>
+  <div class="foot"><span class="who"><span class="who"><b>이인식</b></span> · <span class="who">정책토론회</span> · 뉴스핌</span><a class="src" href="https://www.newspim.com/news/view/20261103000913" target="_blank" rel="noopener noreferrer">뉴스핌 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.11.11.03</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">임규호 부위원장, 마을버스 근본적 운영체계 개선 촉구</p>
+  <div class="foot"><span class="who"><span class="who"><b>임규호</b></span> · <span class="who">정책토론회</span> · 프레스큐</span><a class="src" href="https://pressq.kr/View.aspx?No=4295272" target="_blank" rel="noopener noreferrer">프레스큐 원문 ↗</a></div>
+</article>
+</main>
+<footer class="page">서울시의회 교통위원회 공개 자료(언론 보도 · 공식 회의록) 원문 링크 모음. 수록 내용은 공개 출처를 그대로 연결한 것입니다.</footer>
+</div>
+</body>
+</html>
