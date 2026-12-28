@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>2026년 9월 · 교통위 아카이브</title>
+<style>
+  :root {
+    --bg: #F5F6F8; --surface: #FFFFFF; --surface-2: #F0F2F5;
+    --text: #15181C; --sub: #4B5563; --quiet: #6B7280;
+    --line: rgba(21,24,28,.09); --accent: #1E4E8C; --accent-soft: #EAF2FB;
+    --press-bg: #EAF2FB; --press-tx: #1D4E89;
+    --doc-bg: #EEF0F3; --doc-tx: #374151;
+    --min-bg: #E6F4EF; --min-tx: #145A47;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F1216; --surface: #181C22; --surface-2: #222730;
+      --text: #F2F4F7; --sub: #B7C0CC; --quiet: #8A94A3;
+      --line: rgba(255,255,255,.10); --accent: #7AB0F5; --accent-soft: rgba(122,176,245,.16);
+      --press-bg: rgba(96,165,250,.18); --press-tx: #9BC5FA;
+      --doc-bg: rgba(148,163,184,.18); --doc-tx: #CBD5E1;
+      --min-bg: rgba(34,197,134,.16); --min-tx: #7FE2BA;
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic",
+      "Noto Sans KR", "Nanum Gothic", sans-serif;
+    font-size: 15px; line-height: 1.5; }
+  a { color: var(--accent); }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 18px 14px 48px; }
+  header.page { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .crumb { font-size: 12.5px; color: var(--quiet); margin: 0 0 8px; }
+  .crumb a { color: var(--quiet); text-decoration: none; }
+  .crumb a:hover { color: var(--accent); text-decoration: underline; }
+  h1 { margin: 0; font-size: 23px; font-weight: 800; letter-spacing: -.02em; }
+  .subtitle { margin: 4px 0 0; font-size: 12.5px; color: var(--quiet); }
+  .stats { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+  .pill { background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 10px; font-size: 12px; color: var(--sub); }
+  h2.sec { font-size: 14px; font-weight: 700; color: var(--sub); margin: 24px 0 8px;
+    letter-spacing: .01em; }
+  .cards { display: grid; gap: 8px; }
+  @media (min-width: 560px) { .cards.two { grid-template-columns: 1fr 1fr; } }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius); padding: 13px 14px;
+    transition: border-color .15s ease, transform .15s ease; }
+  a.card:hover { border-color: var(--accent); }
+  .card-title { font-size: 15.5px; font-weight: 700; margin: 0; }
+  .card-sub { font-size: 12.5px; color: var(--quiet); margin: 4px 0 0; }
+  .card-num { float: right; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .note { font-size: 12.5px; color: var(--quiet); margin: 10px 0 0; }
+  /* item list */
+  .list { display: grid; gap: 8px; margin-top: 12px; }
+  article.item { background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 12px 14px; }
+  .item-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .date { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .01em; }
+  .badge { font-size: 11px; font-weight: 700; border-radius: 6px; padding: 2px 7px; line-height: 1.5;
+    white-space: nowrap; }
+  .b-press { background: var(--press-bg); color: var(--press-tx); }
+  .b-doc { background: var(--doc-bg); color: var(--doc-tx); }
+  .b-min { background: var(--min-bg); color: var(--min-tx); }
+  .item-title { margin: 5px 0 0; font-size: 15px; font-weight: 700; line-height: 1.42;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .topic { margin: 5px 0 0; font-size: 13.5px; color: var(--sub); line-height: 1.55;
+    word-break: keep-all; overflow-wrap: anywhere; }
+  .who { font-size: 12.5px; color: var(--sub); font-weight: 600; }
+  .who b { color: var(--text); }
+  .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 6px 10px; margin-top: 8px; }
+  a.src { display: inline-block; font-size: 12.5px; font-weight: 600; text-decoration: none;
+    background: var(--accent-soft); color: var(--accent); border-radius: 8px; padding: 5px 9px;
+    white-space: nowrap; }
+  a.src:hover { text-decoration: underline; }
+  /* minutes */
+  section.session { margin-top: 22px; }
+  .session-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px;
+    padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
+  .session-head h2 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -.01em; }
+  .session-meta { font-size: 12.5px; color: var(--quiet); }
+  .session-head a { margin-left: auto; }
+  .member-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 8px; margin-top: 10px; }
+  .member-name { font-size: 14px; font-weight: 800; }
+  footer.page { margin-top: 30px; padding-top: 12px; border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--quiet); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="page">
+  <p class="crumb"><a href="../index.html">← 교통위 아카이브 목차</a></p>
+  <h1>2026년 9월 교통위 자료</h1>
+  <p class="subtitle">서울시의회 교통위원회 관련 언론 보도 · 공개 의회 문서</p>
+  <div class="stats">
+    <span class="pill">전체 8건</span>
+    <span class="pill">언론 보도 6건</span>
+    <span class="pill">의회 문서 2건</span>
+  </div>
+</header>
+<main class="list">
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.16</span><span class="badge b-doc">의회 문서</span></div>
+  <p class="item-title">서울특별시 정차·주차위반차량 견인 등에 관한 조례 일부개정조례안</p>
+  <div class="foot"><span class="who"><b>이광희 등</b> · 검토보고서 → 통과 · 서울시의회 검토보고서</span><a class="src" href="https://www.smc.seoul.kr/comt/infoView.do?menuId=015004003&amp;prTypeCd=01&amp;geNum=012&amp;billNo=00167&amp;biTypeCd=1&amp;biNum=1" target="_blank" rel="noopener noreferrer">서울시의회 검토보고서 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.11</span><span class="badge b-doc">의회 문서</span></div>
+  <p class="item-title">[서울시설공단] 제339회 임시회 교통위원회 소관 실국 업무보고</p>
+  <div class="foot"><span class="who"><b>서울시설공단</b> · 업무보고자료 · 서울시의회 업무보고</span><a class="src" href="https://www.smc.seoul.kr/board/BoardList.do?boardTypeId=98&amp;menuId=015005002" target="_blank" rel="noopener noreferrer">서울시의회 업무보고 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.04</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">우천 시 지하철 승하차·계단 미끄럼 사고 방지책 마련해야</p>
+  <div class="foot"><span class="who"><b>이재식</b> · 업무보고 질의 · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20260904500109" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.04</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">따릉이 개인정보 유출, 시민 정보보호 체계 전면 점검해야</p>
+  <div class="foot"><span class="who"><b>이광희</b> · 업무보고 질의 · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20260904500102" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.04</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">장애인콜택시 평균 대기 34분 뒤에 가려진 ‘5시간 대기’ 살펴야</p>
+  <div class="foot"><span class="who"><b>유기훈</b> · 업무보고 질의 · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20260904500192" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.03</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">동북선 연장, 서울시 도시철도망 수정계획에 반드시 반영해야</p>
+  <div class="foot"><span class="who"><b>유기훈</b> · 업무보고 질의 · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20260903500040" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.02</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">출근시간 ‘지옥철’ 인데 혼잡도는 ‘보통’…시민 체감 반영하도록 보완해야</p>
+  <div class="foot"><span class="who"><b>김회근</b> · 업무보고 질의 · 서울신문</span><a class="src" href="https://go.seoul.co.kr/news/newsView.php?id=20260902500197" target="_blank" rel="noopener noreferrer">서울신문 원문 ↗</a></div>
+</article>
+<article class="item">
+  <div class="item-top"><span class="date">2026.09.01</span><span class="badge b-press">언론 보도</span></div>
+  <p class="item-title">고찬양 서울시의원, 에스컬레이터 충분한 예산 확보로 선제적 관리해야</p>
+  <div class="foot"><span class="who"><b>고찬양</b> · 업무보고 질의 · SWTV</span><a class="src" href="https://swtvnews.com/news/newsview.php?ncode=1065577961252457" target="_blank" rel="noopener noreferrer">SWTV 원문 ↗</a></div>
+</article>
+</main>
+<footer class="page">서울시의회 교통위원회 공개 자료(언론 보도 · 공식 회의록) 원문 링크 모음. 수록 내용은 공개 출처를 그대로 연결한 것입니다.</footer>
+</div>
+</body>
+</html>
